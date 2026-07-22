@@ -1,0 +1,7 @@
+build/
+*.o
+*.o.d
+moc_*
+.qmake.stash
+.autogen
+.idea/
